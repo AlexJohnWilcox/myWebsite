@@ -8,7 +8,10 @@ export function ProjectCard({ project }) {
     <motion.div className={styles.card} onClick={() => setOpen(o => !o)} data-interactive>
       <div className={styles.meta}>
         <span>{project.category.toUpperCase()}</span>
-        <span>{project.year}</span>
+        <span className={styles.right}>
+          {project.retired && <span className={styles.retired}>RETIRED</span>}
+          {project.year}
+        </span>
       </div>
       <div className={styles.title}>{project.title}</div>
       <div className={styles.summary}>{project.summary}</div>

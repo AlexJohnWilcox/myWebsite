@@ -19,6 +19,21 @@
   letter-spacing: 1.5px;
 }
 
+.meta .right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.retired {
+  color: var(--ink-mute);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
 .title {
   font-family: var(--serif);
   font-style: italic;

@@ -48,6 +48,7 @@ export const projects = [
     title: 'Pi-hole + Forward Proxy Home Server',
     category: 'cybersecurity',
     year: 2026,
+    retired: true,
     tags: ['Arch Linux', 'Docker', 'Pi-hole', 'WireGuard', 'Self-hosted'],
     summary: 'ThinkPad turned home server running network wide ad blocking and a VPN tunneled forward proxy.',
     body: 'In the summer of 2025 I purchased a ThinkPad for tinkering, and recently put it to work as a dedicated home server running Arch Linux 24/7. After researching practical self hosting use cases, I configured it as both a Pi-hole DNS sinkhole and a forward proxy for all of my devices. Using Docker, I deployed Pi-hole and WireGuard, then connected my desktop, laptop, and phone through the WireGuard VPN tunnel. The result is network wide DNS level ad blocking and a forward proxy layer that adds an extra degree of privacy and security across every device I own.',
