@@ -4,7 +4,9 @@ import { Typewriter } from '@/components/Typewriter'
 import { projects } from '@/data/projects'
 import styles from './Hub.module.css'
 
-const games = projects.filter(p => p.category === 'games' && p.links.demo)
+// A game plays from its demo here, or from its Steam page when that's the only place it lives.
+const playLink = p => p.links.demo ?? p.links.wishlist
+const games = projects.filter(p => p.category === 'games' && playLink(p))
 
 const BUILD = `MMXXVI · v2.2 · BUILD ${new Date().toISOString().slice(5, 10).replace('-', '')}`
 
@@ -30,7 +32,7 @@ export function Hub() {
               {games.map(g => (
                 <div key={g.slug} className={styles.gameRow}>
                   <span>{g.title}</span>
-                  <a href={g.links.demo} target="_blank" rel="noopener noreferrer" onClick={e => e.stopPropagation()}>[ PLAY ]</a>
+                  <a href={playLink(g)} target="_blank" rel="noopener noreferrer" onClick={e => e.stopPropagation()}>[ PLAY ]</a>
                 </div>
               ))}
             </div>
