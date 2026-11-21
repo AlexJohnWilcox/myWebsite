@@ -425,15 +425,23 @@ function loadProgress() {
   } catch { return null; }
 }
 
-// ── Session API ──────────────────────────────────────────────────────────
+// ── Win history (localStorage) ───────────────────────────────────────────
+const HISTORY_KEY = 'countriesGame_history';
+
+function readHistory() {
+  try { return JSON.parse(localStorage.getItem(HISTORY_KEY)) || []; }
+  catch { return []; }
+}
+
+function writeHistory(rows) {
+  try { localStorage.setItem(HISTORY_KEY, JSON.stringify(rows)); } catch {}
+}
+
 async function apiRecordWin(seconds) {
-  try {
-    await fetch('/api/win', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ seconds })
-    });
-  } catch(e) { console.warn('Could not record win', e); }
+  const rows = readHistory();
+  const id = rows.reduce((max, r) => Math.max(max, r.id), 0) + 1;
+  rows.unshift({ id, end_time: new Date().toLocaleString(), seconds });
+  writeHistory(rows);
 }
 
 // ── Country list UI ──────────────────────────────────────────────────────
@@ -568,7 +576,7 @@ async function initMap() {
 
   let world;
   try {
-    world = await d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json');
+    world = await d3.json('countries-50m.json');
   } catch(e) {
     mapLoading.textContent = 'Map failed to load. Check your connection.';
     return;
@@ -793,7 +801,7 @@ async function finishGame(completed, gaveUp) {
 // ── History ──────────────────────────────────────────────────────────────
 async function loadHistory() {
   try {
-    const rows = await fetch('/api/sessions').then(r => r.json());
+    const rows = readHistory();
     const tbody = document.getElementById('history-tbody');
     tbody.innerHTML = '';
 
@@ -819,13 +827,13 @@ async function loadHistory() {
 
 async function deleteSession(id) {
   if (!confirm(`Delete session #${id}?`)) return;
-  await fetch(`/api/session/${id}`, { method: 'DELETE' });
+  writeHistory(readHistory().filter(r => r.id !== id));
   await loadHistory();
 }
 
 async function clearAllSessions() {
   if (!confirm('Delete ALL sessions? This cannot be undone.')) return;
-  await fetch('/api/sessions', { method: 'DELETE' });
+  writeHistory([]);
   await loadHistory();
 }
 
