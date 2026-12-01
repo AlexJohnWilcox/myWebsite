@@ -22,6 +22,20 @@ export function About() {
             {about.overview.map((para, i) => (
               <Typewriter key={i} as="p" speed="fast" className={styles.para}>{para}</Typewriter>
             ))}
+            <ol className={styles.updates}>
+              {about.updates.map((u, i) => {
+                const live = i === about.updates.length - 1
+                return (
+                  <li key={u.date} className={styles.update}>
+                    <span className={styles.updateDate}>
+                      <span className={`${styles.updateDot} ${live ? styles.live : styles.past}`} aria-hidden="true" />
+                      {u.date}:{live && <span className={styles.liveTag}>LIVE</span>}
+                    </span>
+                    <Typewriter as="p" speed="fast" className={styles.para}>{u.text}</Typewriter>
+                  </li>
+                )
+              })}
+            </ol>
           </div>
 
           <div className={styles.pullWrap}>

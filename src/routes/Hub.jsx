@@ -17,7 +17,7 @@ export function Hub() {
       <section className={styles.hero}>
         <div className={styles.meta}>
           <span>{BUILD}</span>
-          <span className={styles.avail}><span className={styles.dot} />AVAILABLE MAY 2026</span>
+          <span className={styles.avail}><span className={styles.dot} />IT TECHNICIAN @ BENTON TECH SOLUTIONS</span>
         </div>
         <Typewriter as="h1" speed="slow" className={styles.name}>Alex Wilcox</Typewriter>
         <Typewriter as="div" speed="flash" className={styles.role}>
