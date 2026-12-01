@@ -21,7 +21,7 @@ export function Hub() {
         </div>
         <Typewriter as="h1" speed="slow" className={styles.name}>Alex Wilcox</Typewriter>
         <Typewriter as="div" speed="flash" className={styles.role}>
-          CYBERSECURITY · WEB DESIGN · GAME DEVELOPMENT
+          CYBERSECURITY · IT · GAME DEVELOPMENT
         </Typewriter>
         <div className={styles.gamesBlurb}>
           <button className={styles.gamesToggle} onClick={() => setGamesOpen(o => !o)} data-interactive>
