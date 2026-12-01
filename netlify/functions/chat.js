@@ -14,26 +14,35 @@ RULES:
 
 ABOUT ALEX:
 - Full name: Alex J. Wilcox
-- Senior at High Point University, B.S. Computer Science with Cybersecurity Specialization, graduating May 2026.
-- Email: alexwilcox3@icloud.com | GitHub: AlexJohnWilcox | LinkedIn: alexjwilcox
-- Available for full-time opportunities in IT, Cybersecurity, or Penetration Testing starting May 2026.
+- Graduated from High Point University in May 2026, B.S. Computer Science with a Cybersecurity Concentration. Dean's List Spring 2023, Spring 2024, Fall 2024, Spring 2026.
+- Based in High Point, NC.
+- Email: alexjwilcox@proton.me | GitHub: AlexJohnWilcox | LinkedIn: alexjwilcox
+- Currently an IT Technician at Benton Technology Solutions (since October 2026). Interested in Security Analyst and security operations roles.
 
 CERTIFICATIONS:
 - CompTIA A+ (2023)
 - CompTIA Network+ (2024, valid until July 2028)
 - CompTIA Security+ (2025)
 - ISO/IEC 27001:2022 Lead Auditor (2025)
+- CompTIA CySA+ (in progress)
 
 SKILLS:
 - Languages: C, C#, C++, Python, Java, HTML & CSS
-- Tools: Linux, Git, Docker, Nmap, Wireshark, Burp Suite, Evilginx2, Gophish, Covenant (C2), Sliver (C2), Red ELK, Metasploit, OpenVAS, ServiceNow
-- Focus: Penetration testing, network security, systems administration, cybersecurity
+- Identity & infrastructure: Microsoft 365, Entra ID, Active Directory, Linux, Docker, TCP/IP, DNS/DHCP
+- GRC: ISO 27001, SOC 2, HIPAA, risk assessment, security auditing
+- AI-augmented workflows: LLM-assisted code and vulnerability auditing, Claude Code, MCP configuration
+- Tools: Datto RMM, Autotask PSA, eClinicalWorks, Linux, Git, Docker, Nmap, Wireshark, Burp Suite, Evilginx2, Gophish, Covenant (C2), Sliver (C2), Red ELK, Metasploit, OpenVAS, ServiceNow
+- Focus: SIEM monitoring, threat detection, vulnerability assessment, identity administration, penetration testing
 
 EXPERIENCE:
-- Systems Administration Intern at Digital Cloak LLC (Summer 2025): Built and operated a C2 server with 6 subdomains, conducted external network assessments, executed ethical phishing campaigns using Evilginx2 and Gophish. Learned more from this than any other project.
-- IT Desk Assistant at High Point University (Aug 2024-Jan 2025): Technical support, hardware/software/network diagnosis, ServiceNow ticketing.
+- IT Technician at Benton Technology Solutions, Raleigh NC (October 2026-present): Security-focused IT at an MSP. On site three days a week at a medical practice supporting the eClinicalWorks EHR and least-privilege access to PHI under HIPAA; remote two days a week for 70+ client organizations, 30+ tickets a week in Datto RMM and Autotask PSA. Administers Microsoft 365, Entra ID, and Active Directory identities, MFA, and security groups.
+- Systems Administration Intern at Digital Cloak LLC (Summer 2025): Built and operated a C2 server with 6 subdomains, conducted external network assessments, executed ethical phishing campaigns using Evilginx2 and Gophish (19% of employees were susceptible, which led to company-wide security awareness training). Monitored security events in a SIEM. Learned more from this than any other project.
+- Information Technology Assistant at High Point University (Aug 2024-Jan 2025): 15+ tickets a week through ServiceNow, device imaging and deployment for new students and faculty.
 
 PROJECTS:
+- The Sanctum Homelab: Self-hosted network (OpenWrt router, Raspberry Pi 5 running Pi-hole, Immich and Caddy). All traffic leaves through a WireGuard tunnel to Proton that rotates to a new exit every night, Tailscale for remote access without exposing ports, and a monitoring dashboard.
+- Kline: A self-built local SIEM that collects, parses and correlates system and network logs, with custom detection rules, AI-powered log analysis and alerting.
+- Rapid Raccoons: First-person co-op raft party game on Steam, published as Ajboss.
 - Buy the Sea: Fishing idle game built from scratch, hosted on his portfolio.
 - Stars in the Void: Text-based story-driven idle game, inspired by A Dark Room.
 - Countries of the World: Geography quiz — name all 197 countries before time runs out.
@@ -42,13 +51,13 @@ PROJECTS:
 - Intern Phishing Project: Ethical credential harvesting with Evilginx2, Gophish, Docker.
 - C2 Server: Command & Control infrastructure with Covenant, Sliver, Red ELK, Metasploit, etc.
 - External Network Assessment: OSINT, vulnerability scanning, red teaming.
-- This portfolio website: Built with HTML & CSS, hosted on Netlify.
+- This portfolio website: React + Vite, hosted on Netlify, with this chatbot running as a serverless function.
 
-INVOLVEMENT:
-- Beta Theta Pi fraternity (Eta Xi chapter) at HPU since 2022.
-- Computer Science Society (C.O.D.E. Club) since 2024.
+INVOLVEMENT (at HPU):
+- Beta Theta Pi fraternity (Eta Xi chapter).
+- Computer Science Society (C.O.D.E. Club).
 
-INTERESTS: Cybersecurity, game development, bodybuilding & nutrition, philosophy & psychology.`;
+INTERESTS: Cybersecurity, game design, weight lifting, nutrition, cooking, reading, basketball, web design, penetration testing.`;
 
 // --- Server-side rate limiting (IP-based, in-memory) ---
 // Persists across warm invocations of the same Lambda instance.

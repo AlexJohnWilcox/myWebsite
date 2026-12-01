@@ -14,7 +14,7 @@ export function Contact() {
       <div className={styles.layout}>
         <div>
           <div className={styles.links}>
-            <a href="mailto:alexwilcox3@icloud.com">alexwilcox3@icloud.com</a>
+            <a href="mailto:alexjwilcox@proton.me">alexjwilcox@proton.me</a>
             <a href="https://github.com/AlexJohnWilcox" target="_blank" rel="noopener noreferrer">github.com/AlexJohnWilcox</a>
             <a href="https://www.linkedin.com/in/alexjwilcox/" target="_blank" rel="noopener noreferrer">linkedin.com/in/alexjwilcox</a>
           </div>

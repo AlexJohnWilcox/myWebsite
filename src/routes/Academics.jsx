@@ -16,6 +16,13 @@ export function Academics() {
       </Typewriter>
 
       <section className={styles.section}>
+        <h2 className={styles.sectionHead}>Dean's List</h2>
+        <div className={styles.courseGrid}>
+          {academics.deansList.map(t => <span key={t} className={styles.courseChip}>{t}</span>)}
+        </div>
+      </section>
+
+      <section className={styles.section}>
         <h2 className={styles.sectionHead}>Coursework</h2>
         <div className={styles.courseGrid}>
           {academics.coursework.map(c => <span key={c} className={styles.courseChip}>{c}</span>)}
